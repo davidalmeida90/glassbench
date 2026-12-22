@@ -2,7 +2,7 @@
 
 Reference notes from the first run, SPY on 2026-09-13, with all 4 analysts selected and DeepSeek as the provider (`deepseek-v4-flash` quick, `deepseek-v4-pro` deep). Repo: TauricResearch/TradingAgents, commit `be952b8` (v0.4.2).
 
-> Recorded on v0.4.2. Two things have changed since: from 0.5.2 the analysts run in parallel, and from 0.6.0 each analyst is a graph of its own (its model turns, its tools and a wrap-up turn) with its own message history, so the `Msg Clear` nodes in section 6 are gone and an analyst hands on only its report. Roles, debates and decision stages below are unchanged.
+> Recorded on v0.4.2. Two things have changed since: from 0.5.2 the analysts run in parallel, and from 0.6.0 each analyst is a graph of its own (its model turns, its tools and a wrap-up turn) with its own message history, so the `Msg Clear` nodes in section 6 are gone and an analyst hands on only its report. Roles, debates and decision stages below are unchanged up to 0.6.0, the version Glassbench runs. TradingAgents 1.0 (November 2026) replaced this design with a single research agent and is not covered here.
 
 ---
 

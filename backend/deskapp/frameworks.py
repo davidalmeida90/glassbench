@@ -116,6 +116,7 @@ TRADINGAGENTS = {
             "Analysts run in parallel and independently. Since 0.6.0 each one works in a graph of its own, with its own message history, and hands on only its report (earlier versions wiped its tool messages after the report).",
             "Bull and bear alternate for the configured number of rounds (Desk default: 1). The same holds for the three risk voices.",
             "Quick model: analysts, debaters, trader. Deep model: research manager and portfolio manager.",
+            "TradingAgents 1.0 (November 2026) replaced this committee with a single research agent. This sheet and every TradingAgents run here describe the committee design, up to 0.6.0.",
         ],
     },
     "agents": _ta_agents(),
